@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ming Xu 的个人主页，展示教育背景、研究兴趣、项目经历和联系方式。"
+    />
+    <title>Ming Xu | Personal Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=2" />
+  </head>
+  <body>
+    <header class="top-nav" aria-label="Page navigation">
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Completed Courses</a>
+      <a href="#contact">Contact</a>
+    </header>
+
+    <main class="page-shell">
+      <aside class="profile-panel" aria-label="Profile">
+        <div class="profile-card">
+          <img class="avatar" src="assets/cat-avatar-white.png" alt="Cat avatar" />
+
+          <div class="identity">
+            <p class="eyebrow">Personal Website</p>
+            <h1>Ming Xu</h1>
+            <p class="school">M.S. Applied Statistics · May 2027</p>
+          </div>
+
+          <p class="bio">
+            <span>Research Areas</span>
+            Generative AI, foundation models, multimodal learning, computer vision, and
+            uncertainty quantification.
+          </p>
+
+          <dl class="profile-list">
+            <div>
+              <dt>University</dt>
+              <dd>University of Michigan</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Ann Arbor, US</dd>
+            </div>
+          </dl>
+        </div>
+      </aside>
+
+      <section class="content-panel">
+        <section class="section-block" id="projects" aria-labelledby="projects-title">
+          <div class="section-title">
+            <p class="eyebrow" id="projects-title">Projects</p>
+          </div>
+
+          <div class="project-stack">
+            <article class="project-item">
+              <div class="project-index">01</div>
+              <div class="project-body">
+                <p class="meta">Diffusion Models · Uncertainty Quantification · Quantile Prediction</p>
+                <h3>Posterior Quantile Distillation for Diffusion UQ</h3>
+                <p>
+                  Developing a quantile-conditioned distillation framework for diffusion
+                  model posteriors, with the goal of enabling efficient uncertainty
+                  quantification without repeatedly sampling from the full generative model.
+                </p>
+                <a href="https://github.com/zoehsu-code/posterior-quantile-distillation">View project</a>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-index">02</div>
+              <div class="project-body">
+                <p class="meta">Vision-Language Models · JEPA · CLIP · Closed-Loop Optimization</p>
+                <h3>CA-CLO for JEPA and Language Supervision</h3>
+                <p>
+                  Proposed a conflict-aware closed-loop controller that adaptively adjusts
+                  the CLIP loss weight during I-JEPA and language-supervised training,
+                  reducing total loss and improving COCO retrieval recall over a fixed-weight
+                  baseline.
+                </p>
+                <a href="assets/ca-clo-poster.pdf">View project</a>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-index">03</div>
+              <div class="project-body">
+                <p class="meta">Multimodal Music · Emotion Analysis · Neural Networks</p>
+                <h3>Multimodal Music Emotion Analysis</h3>
+                <p>
+                  Developed a multimodal music emotion analysis system using BERT, VGGish,
+                  and a multi-layer neural network, achieving PMEmo2019 results of MSE
+                  0.0178/0.0233 and MAE 0.1108/0.1193 for valence and arousal prediction.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block two-column" id="education" aria-labelledby="education-title">
+          <div class="section-title">
+            <p class="eyebrow" id="education-title">Education</p>
+          </div>
+          <div class="timeline">
+            <article>
+              <span class="date">Aug 2025 - May 2027</span>
+              <h3>M.S. in Applied Statistics</h3>
+              <p>University of Michigan, with coursework in Computer Science and Engineering.</p>
+            </article>
+            <article>
+              <span class="date">Sep 2020 - Jul 2024</span>
+              <h3>B.S. in Data Science and Big Data Technology</h3>
+              <p>Central University of Finance and Economics, second major in Finance.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block two-column" id="experience" aria-labelledby="experience-title">
+          <div class="section-title">
+            <p class="eyebrow" id="experience-title">Coursework</p>
+          </div>
+          <div class="course-list">
+            <article class="course-row">
+              <span>CSE 572</span>
+              <p>Randomness and Computation</p>
+              <span></span>
+            </article>
+            <article class="course-row">
+              <span>SI 649</span>
+              <p>Information Visualization</p>
+              <a href="https://github.com/zoehsu-code/Visulization-for-gender-stem-gap">[Final project]</a>
+            </article>
+            <article class="course-row">
+              <span>STATS 500</span>
+              <p>Regression Analysis</p>
+              <span></span>
+            </article>
+            <article class="course-row">
+              <span>CSE 543</span>
+              <p>Ethics in AI and Robotics</p>
+              <span></span>
+            </article>
+            <article class="course-row">
+              <span>CSE 584</span>
+              <p>Advanced Database Systems</p>
+              <a href="https://github.com/zoehsu-code/Cost-Aware-Sequential-Query-Rewriting">[Final project]</a>
+            </article>
+            <article class="course-row">
+              <span>DATASCI 503</span>
+              <p>Statistical Machine Learning</p>
+              <span></span>
+            </article>
+            <article class="course-row">
+              <span>EECS 545</span>
+              <p>Machine Learning</p>
+              <a href="assets/ca-clo-poster.pdf">[Final project]</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact-strip" id="contact" aria-labelledby="contact-title">
+          <div>
+            <p class="eyebrow" id="contact-title">Contact</p>
+          </div>
+          <div class="contact-links">
+            <a href="assets/cv-ming-xu.pdf">CV</a>
+            <a href="mailto:xvming@umich.edu">Email</a>
+            <a href="https://github.com/zoehsu-code">GitHub</a>
+            <a href="https://www.linkedin.com/in/ming-xu-68879a383/">LinkedIn</a>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
