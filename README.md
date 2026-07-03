@@ -2,6 +2,8 @@
 
 Static personal website for GitHub Pages.
 
+Website: https://zoehsu-code.github.io/personal_website/
+
 ## Files
 
 - `index.html` contains the page content.
