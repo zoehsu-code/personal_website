@@ -12,5 +12,4 @@ Static personal website for GitHub Pages.
 
 ## GitHub Pages
 
-This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
-After pushing to `main`, GitHub Pages will deploy the site.
+The static site is published from the `gh-pages` branch.
